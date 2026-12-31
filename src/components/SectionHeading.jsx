@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { motion } from "framer-motion";
 
 const SectionHeading = ({ children, subtitle }) => {
@@ -18,6 +19,11 @@ const SectionHeading = ({ children, subtitle }) => {
       <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-gradient-to-r from-cyan-500 to-purple-500" />
     </motion.div>
   );
+};
+
+SectionHeading.propTypes = {
+  children: PropTypes.node,
+  subtitle: PropTypes.string,
 };
 
 export default SectionHeading;

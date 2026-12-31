@@ -1,47 +1,21 @@
 import { ABOUT_TEXT } from "../constants";
-import { motion } from "framer-motion";
-import SectionHeading from "./SectionHeading";
 
-const About = () => {
+export default function About() {
   return (
-    <section id="about" className="section-border section-padding">
-      <SectionHeading subtitle="A little about who I am and what I do">
-        About <span className="text-neutral-500">Me</span>
-      </SectionHeading>
-
-      <motion.div
-        whileInView={{ opacity: 1, y: 0 }}
-        initial={{ opacity: 0, y: 40 }}
-        viewport={{ once: true, margin: "-80px" }}
-        transition={{ duration: 0.6 }}
-        className="mx-auto max-w-3xl"
-      >
-        <div className="card relative overflow-hidden">
-          <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-cyan-500 to-purple-500" />
-          <p className="pl-6 text-lg leading-relaxed text-neutral-300">
-            {ABOUT_TEXT}
-          </p>
+    <>
+      <section id="about" className="split"><h2>About me</h2><p>{ABOUT_TEXT}</p></section>
+      <section id="teaching" className="split">
+        <h2>Robotics &amp; STEM</h2>
+        <div>
+          <p>I teach students robotics and STEM. Here’s a short exercise that brings measurement, programming and problem-solving together.</p>
+          <details>
+            <summary>Teaching note · Why does a rover drift?</summary>
+            <p>Give both motors the same speed and ask the rover to travel one metre. Mark the start and finish with tape. How far to the left or right does it end up?</p>
+            <p>Repeat the run three times. If it consistently veers left, try slowing the right wheel slightly. Keep the surface, starting position and run time the same. Compare the new measurements with the first three.</p>
+            <p>Now change the surface. Does the same correction still work? That question leads into feedback control: how could a sensor help the rover correct its course while it moves?</p>
+          </details>
         </div>
-
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
-          {[
-            { value: "3+", label: "Years Experience" },
-            { value: "10+", label: "Projects Built" },
-            { value: "5+", label: "Technologies" },
-            { value: "100%", label: "Passion" },
-          ].map((stat) => (
-            <div
-              key={stat.label}
-              className="rounded-xl border border-neutral-800/60 bg-neutral-900/30 p-4 text-center"
-            >
-              <p className="text-2xl font-bold text-cyan-400">{stat.value}</p>
-              <p className="mt-1 text-xs text-neutral-500">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-      </motion.div>
-    </section>
+      </section>
+    </>
   );
-};
-
-export default About;
+}

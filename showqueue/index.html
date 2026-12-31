@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        if (localStorage.getItem("portfolio-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+        }
+      } catch { /* Storage may be disabled. */ }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/anj.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- metadata -->
+  </head>
+  <body data-page="showqueue">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+<defs>
+ <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke="#24251e" stroke-width=".9"/></pattern>
+ <g id="wheel">
+  <path d="M0-34L18-38C53-43 55 23 24 30L0 34" fill="#24251e"/>
+  <path d="M5-31l15-3M17-25l14-3M24-15l14-3M27-4l14-2M27 7l13-2M24 19l12-3M18 28l11-3" stroke="#faf7ee" stroke-width="2"/>
+  <ellipse rx="26" ry="34" fill="#faf7ee"/>
+  <ellipse rx="21" ry="29" fill="url(#hatch)"/>
+  <ellipse rx="13" ry="18" fill="#faf7ee"/>
+  <ellipse rx="5" ry="7" fill="#24251e"/>
+ </g>
+ <g id="eye">
+  <ellipse rx="21" ry="24" fill="#faf7ee"/>
+  <ellipse rx="16" ry="19" fill="#24251e"/>
+  <circle cx="-5" cy="-6" r="5" fill="#faf7ee"/>
+  <circle cx="5" cy="6" r="2" fill="#faf7ee"/>
+ </g>
+</defs>
+<g stroke="#24251e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="#faf7ee">
+ <path d="M350 261C290 285 222 254 313 229Q358 214 271 198" stroke="#bd4026" fill="none" stroke-dasharray="6 7"/>
+ <path d="M48 228l155 39 99-45-133-28z" fill="url(#hatch)" stroke="none"/>
+ <use href="#wheel" x="92" y="201"/>
+ <path d="M84 159l99-33 103 32-104 40z" fill="#e85931"/>
+ <path d="M84 159l98 32v38l-98-33zM182 191l104-33v35l-104 36z"/>
+ <path d="M182 191l104-33v35l-104 36z" fill="url(#hatch)"/>
+ <path d="M96 174l1 15m6-13 1 15m6-13 1 15m6-13 1 15m6-13 1 15"/>
+ <path d="M145 194l22 7v10l-22-7z" fill="#24251e"/>
+ <use href="#wheel" x="194" y="224"/><use href="#wheel" x="259" y="201"/>
+ <path d="M237 152l18-84"/><circle cx="256" cy="65" r="6" fill="#eb572d"/>
+ <path d="M160 157v-48h18v50q-9 7-18-2z"/>
+ <path d="M159 134q-25 6-24 24m44-18q27-2 26 15" fill="none"/>
+ <g transform="rotate(-9 148 90)">
+  <path d="M87 56l31-10h101q9 0 9 11v47l-35 15z" fill="url(#hatch)"/>
+  <path d="M87 56l31-10h101l-30 10z"/>
+  <rect x="78" y="55" width="121" height="65" rx="10"/>
+  <use href="#eye" x="111" y="87"/><use href="#eye" x="166" y="87"/>
+ </g>
+ <path d="M57 84L34 76m31-5L48 50m6 50-29 3" stroke="#d44925" stroke-width="4"/>
+</g></svg>

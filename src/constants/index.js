@@ -1,39 +1,29 @@
-import showqueue from '../assets/projects/showqueue-thumbnail.png'
-import devconnectThumbnail from '../assets/projects/devconnect-thumbnail.png'
-import ghanabiteThumbnail from '../assets/projects/ghanabite-thumbnail.png'
 import resume from '../assets/resume.pdf'
 
-export const HERO_CONTENT = `Hi, I'm Jamal Nasir 👋
+export const HERO_CONTENT = "I’m a software engineer at Aijalons. I build full-stack web applications and teach students robotics and STEM.";
 
-Full-Stack Software Developer building modern web applications, scalable backend services, and cloud-native solutions.
-
-Turning ideas into reliable products with React, Node.js, ASP.NET Core, Docker, and AWS.
-`;
-
-export const ABOUT_TEXT = `I'm Jamal Nasir, a Full-Stack Software Developer passionate about building modern web applications and scalable backend services.
-
-With experience in React, Node.js, Express, MongoDB, PostgreSQL, and ASP.NET Core, I enjoy turning ideas into real-world products that deliver value to users. My work spans from developing responsive user interfaces and RESTful APIs to deploying production-ready applications on AWS and configuring cloud infrastructure.
-
-I have built projects including e-commerce platforms, business management dashboards, marketplace applications, and administrative systems, while continuously expanding my knowledge of backend architecture, cloud computing, Docker, and system design.
-
-I am driven by continuous learning, problem-solving, and creating software that is reliable, maintainable, and impactful. Currently, I am deepening my expertise in backend engineering, cloud technologies, and scalable system design while building projects that challenge me to grow as a developer.
-
-When I'm not coding, you'll find me exploring new technologies, documenting my learning journey, and sharing insights with the developer community.
-`;
+export const ABOUT_TEXT = "At Aijalons, I work on both sides of a web application, from the interface in Next.js to the services behind it in Node.js. In the classroom, I help students connect what they learn in math and science to the way robots move and respond.";
 
 export const EXPERIENCES = [
   {
-    year: "2024 - Present",
-    role: "Full Stack Engineer",
-    company: "Pkay Software Consultancy",
-    description: `Worked on MERN applications, developing and maintaining full-stack features with React.js, Node.js, Express, and MongoDB. Built responsive user interfaces, integrated frontend components with backend APIs, implemented application logic, and collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Node.js", "Express", "MongoDB", "Redux"],
+    year: "September 2026 – Present",
+    role: "Software Engineer",
+    company: "Aijalons",
+    description: "I build full-stack web applications with Next.js and TypeScript, connecting user interfaces to backend services I develop with Node.js.",
+    technologies: ["Next.js", "TypeScript", "Node.js"],
   },
   {
-    year: "2022 - 2023",
-    role: "Frontend Engineer & IT Technician",
-    company: "Drivers and Vehicle Licensing Authority - Ghana",
-    description: `Assisted in fixing minor software and network problems. Issued driver and rider licenses to vehicle owners.`,
+    year: "January 2024 – June 2026",
+    role: "Full Stack Engineer",
+    company: "Pkay Software Consultancy",
+    description: "I built responsive React interfaces and connected them to APIs backed by Node.js, Express, and MongoDB. I also worked with stakeholders to define requirements and plan delivery timelines.",
+    technologies: ["JavaScript", "React.js", "Node.js", "Express", "MongoDB", "Redux"],
+  },
+  {
+    year: "January 2023 – October 2023",
+    role: "IT Technician",
+    company: "Driver and Vehicle Licensing Authority, Ghana",
+    description: `I supported staff in Wenchi, maintained driver and vehicle records and guided applicants through licensing and registration.`,
     technologies: [
       "HTML",
       "CSS",
@@ -44,7 +34,7 @@ export const EXPERIENCES = [
     ],
   },
   {
-    year: "2021 - 2022",
+    year: "2021 – 2022",
     role: "Team Lead",
     company: "Computer Engineering Department - KNUST",
     description: `Designed the software architecture. Wrote high-quality and maintainable code. Coordinated team activities and presented end-product to supervisor.`,
@@ -52,44 +42,56 @@ export const EXPERIENCES = [
   },
 ];
 
+function screenshot(name) {
+  const base = "/images/" + name + "-";
+  return {
+    image: base + "1672.webp",
+    srcSet: [640, 1200, 1672].map(w => base + w + ".webp " + w + "w").join(", "),
+  };
+}
+
 export const PROJECTS = [
   {
-    title: "Show Booking plaform",
-    image: showqueue,
+    title: "ShowQueue",
+    ...screenshot("showqueue"),
+    study: "/showqueue/",
     description:
-      "ShowQueue is a modern movie booking platform that allows users to discover trending movies, explore show details, book cinema tickets, and reserve seats for upcoming screenings through a fast and intuitive user experience.",
-    technologies: ["React", "TailwindCSS", "Javascript", "Inngest", "Node.js", "Express", "MongoDB"],
+      "Discover movies, choose a screening, and reserve seats on an interactive cinema map.",
+    technologies: ["React", "Tailwind CSS", "JavaScript", "Stripe", "Inngest", "Node.js", "Express", "MongoDB"],
     live: 'https://moviestore-afrik.vercel.app',
     code: 'https://github.com/jamalabdulnasir220/movieStore'
   },
   {
-    title: "Developer's Connect Platform",
-    image: devconnectThumbnail,
+    title: "DevConnect",
+    ...screenshot("devconnect"),
+    study: "/devconnect/",
+    frontend: "https://github.com/jamalabdulnasir220/devConnect-frontend",
     description:
-      "DevConnect is a networking platform designed to help developers discover, connect, and collaborate with like-minded professionals. Inspired by the swipe-based experience of modern social platforms, users can browse developer profiles, express interest, build connections, and expand their professional network within the tech community.",
-    technologies: ["React", "TailwindCSS", "Javascript", "Node.js", "Express", "MongoDB"],
+      "Browse developer profiles, swipe to express interest, and connect with potential collaborators.",
+    technologies: ["React", "Tailwind CSS", "JavaScript", "Node.js", "Express", "MongoDB"],
     live: 'http://13.51.237.44/',
     code: 'https://github.com/jamalabdulnasir220/devConnect'
   },
   {
     title: "GhanaBite",
-    image: ghanabiteThumbnail,
+    ...screenshot("ghanabite"),
+    study: "/ghanabite/",
+    frontend: "https://github.com/jamalabdulnasir220/mern-food-ordering-app-frontend",
+    code: "https://github.com/jamalabdulnasir220/mern-food-ordering-app-backend",
     description:
-      "GhanaBite is a full-stack food ordering platform for discovering local Ghanaian restaurants, browsing authentic dishes, managing carts, processing secure Stripe payments, tracking live orders, and supporting restaurant operations through a manager dashboard.",
-    technologies: ["React", "TailwindCSS", "Typescript", "Node.js", "MongoDB", "Auth0", "Stripe"],
-    live: '#',
-    code: '#'
+      "Order from Ghanaian restaurants, pay with Stripe, and track delivery. A separate dashboard helps managers handle orders.",
+    technologies: ["React", "Tailwind CSS", "TypeScript", "Node.js", "MongoDB", "Auth0", "Stripe"],
   },
 
 ];
 
 export const CONTACT = {
   address: "",
-  phoneNo: "+233 54 657 384 9",
+  phoneNo: "+233 54 657 3849",
   email: "techwithjamal@gmail.com",
 };
 
 export const RESUME = {
   url: resume,
-  filename: "resume",
+  filename: "Abdul-Nasir-Jamal-Resume.pdf",
 };

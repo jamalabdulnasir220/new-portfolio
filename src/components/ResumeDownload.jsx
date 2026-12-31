@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { FaDownload } from "react-icons/fa";
 import { RESUME } from "../constants";
 
@@ -18,6 +19,13 @@ const ResumeDownload = ({
       {children}
     </a>
   );
+};
+
+ResumeDownload.propTypes = {
+  className: PropTypes.string,
+  children: PropTypes.node,
+  onClick: PropTypes.func,
+  showIcon: PropTypes.bool,
 };
 
 export default ResumeDownload;
